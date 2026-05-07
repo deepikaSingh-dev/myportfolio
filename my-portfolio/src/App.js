@@ -561,12 +561,12 @@ export default function App() {
         {/* NAV */}
         <nav style={{ boxShadow: scrolled ? "0 1px 20px rgba(0,0,0,0.06)" : "none" }}>
           <div className="nav-logo">DS</div>
-          <div className="nav-links">
-            <a onClick={() => scrollTo("skills")}>Skills</a>
-            <a onClick={() => scrollTo("projects")}>Work</a>
-            <a onClick={() => scrollTo("experience")}>Experience</a>
-            <a onClick={() => scrollTo("contact")}>Contact</a>
-          </div>
+        <div className="nav-links">
+  <a href="#skills" onClick={() => scrollTo("skills")}>Skills</a>
+  <a href="#projects" onClick={() => scrollTo("projects")}>Work</a>
+  <a href="#experience" onClick={() => scrollTo("experience")}>Experience</a>
+  <a href="#contact" onClick={() => scrollTo("contact")}>Contact</a>
+</div>
         </nav>
         <div className="body-section">
           {/* HERO */}
